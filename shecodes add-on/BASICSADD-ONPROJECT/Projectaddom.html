@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Hobby Project</title>
+    <style>
+      body {
+        background: linear-gradient(135deg, #f8f8f8, #e9e7e8);
+        transition: all 0.5s ease;
+        color: white;
+      }
+      .container {
+        background:#92590f;
+        padding: 10px;
+        border-radius: 20px;
+      }
+      h1 {
+        color: pink;
+        text-align: center;
+        font-family: Georgia, "Times New Roman", Times, serif;
+        padding: 10px 5px;
+        margin: 20px;
+        font-weight: bold;
+        font-size: 50px;
+      }
+      h2 {
+        color: pink;
+        text-align: center;
+      }
+      img {
+        width: 400px;
+        display:block;
+        margin: 0 auto;
+        padding: 10px;
+        border-radius: 5px;
+        border: 2px solid rgba(247, 192, 237, 0.2);
+        box-shadow: 0 10px 30px rgba(247, 192, 237, 0.2);
+
+      }
+      p{
+        color: pink;
+        font-weight: bold;
+        font-style: oblique;
+        max-width: 600px;
+        margin: auto;
+        line-height: 1.6;
+      }
+      button{
+        color: black;
+        background: pink;
+        padding: 15px 20px;
+        display: block;
+        margin: 0 auto;
+        border: 1px solid white;
+        border-radius: 30px;
+        font-size:16px;
+        cursor: pointer;
+        transition: all 200ms ease-in-out
+       
+      }
+      .btn-dark{
+        color: pink;
+        background: black;
+        margin:0%;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        
+
+      }
+      footer{
+        font-size: 15px;
+        text-align: center;
+        font-weight: bold;
+        margin-top: 30px;
+        opacity: 0.7;
+        color: black;
+      }
+      a{
+        font-style: italic;
+        color: pink;
+      }
+      .donuts{
+        border-radius: 10px;
+        transition: all 150ms ease-in-out;
+      }
+      .donuts:hover{
+        filter: contrast(70%);
+        transform: scale(1.1);
+
+      }
+      .grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        margin: 10px;
+        gap: 15px;
+         transition: all 150ms ease-in-out;
+      }
+      .grid img{
+        width: 80%;
+        object-fit: cover;
+        border-radius: 10px;
+        transition: transform 0.3s, opacity 0.3s;
+      }
+
+      .grid img:hover{
+        transform: scale(1.3);
+        opacity:0.8;
+      }
+      .recipe-btn{
+        background: #ffb3c6;
+        transition: all 0.3s ease;
+
+      }
+      .recipe-btn:hover{
+        transform: scale(1.1);
+        background: #ff8fab;
+      }
+      .dark-theme {
+      background: black;
+      color: white;
+      }
+
+      .dark-theme .container {
+      background: rgba(82, 79, 79, 0.6);
+      }
+
+.dark-theme a {
+  color: plum;
+}
+    </style>
+   <body>
+  <div class="container">
+    <button class="theme-btn">Change Theme</button>
+    <h1>Baking</h1>
+    <h2>My favorite hobby</h2>
+    
+      <img
+        src="https://bakefromscratch.com/wp-content/uploads/2017/04/Glazing-Lemon-Poppyseed-Old-Fashioned-Donuts-_-Now-Forager-_-Teresa-Floyd_OTR-696x557.jpg"
+        alt="donuts"
+        class="donuts"
+      />
+      <div class="grid">
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjxpNUACeVXDd8i7DSdq8AoHWsrtoFXQVWqw&s.jpeg"
+        alt="choc chip cookies"
+      />
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr8MSPZ8CH7myG34mANW6nmMJmpWJ4-cCsGw&s.jpg"
+        alt="bread"
+      />
+      <img
+        src="https://images.squarespace-cdn.com/content/v1/66226082e1903b4ef71f4f7a/1731088922310-GNRJJ9E4ZMGQ8V5PXFVK/Creative-process-header.png"
+        alt="cake"
+      />
+      <img
+        src="https://images.pexels.com/photos/3776942/pexels-photo-3776942.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500.jpeg"
+        alt="macarons"
+      />
+        </div>
+      <p>
+        Baking is a dry-heat, thermal cooking method often used for bread,
+        cakes, and pastries. Essential techniques include using accurate
+        measurements, room temperature ingredients, and proper oven temperatures
+        to ensure success. Key staples include flour, sugar, butter, eggs,
+        baking powder, and leavening agents.
+      </p>
+      <button class="recipe-btn">Baking recipes</button>
+    </div>
+    <footer>
+      Coded by
+      <a href="https://www.shecodes.io/graduates/183318-mbali-ngombane"
+        >Mbali Ngombane</a
+      >
+    </footer>
+    <script>
+   let themeButton = document.querySelector(".theme-btn");
+
+    themeButton.addEventListener("click", function () {
+    document.body.classList.toggle("dark-theme");
+
+    if (document.body.classList.contains("dark-theme")) {
+    themeButton.innerHTML = "☀️ Light Mode";
+    } else {
+    themeButton.innerHTML = "🌙 Dark Mode";
+  }
+});
+let recipeButton= document.querySelector(".recipe-btn");
+
+recipeButton.addEventListener("click",function() {
+  let ingredient= prompt("What ingedient do you want recipes for?");
+  if (ingredient) {
+    let url="https://bakingthegoods.com/" + ingredient + "+recipes";
+    window.location.href="https://bakingthegoods.com/";
+  } else {
+    alert("Please enter an ingredient!");
+  }
+  
+});
+      </script>
+  </body>
+</html>

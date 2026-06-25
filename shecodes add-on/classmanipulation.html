@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .dark-theme {
+        background-color: black;
+        color: white;
+      }
+      .btn-white {
+        background-color: white;
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="dark-theme">Dark Theme</button>
+
+    <script>
+      let button = document.querySelector(".dark-theme");
+      button.addEventListener("click", darkTheme);
+
+      function darkTheme() {
+        console.log("Button clicked!");
+        document.body.classList.toggle("dark-theme");
+        button.classList.toggle("btn-white");
+      }
+    </script>
+  </body>
+</html>

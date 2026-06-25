@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style,css" />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        position: relative;
+        width: 50px;
+        height: 100px;
+        background-color: #f0f0f0;
+        align-items: center;
+      }
+      .museum {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+        position: absolute;
+        transition: transform 0.3s ease;
+      }
+      .museum:hover {
+        transform: translate(-50%, -50%) rotate(-20deg);
+      }
+      .Nelson-Mandela {
+        top: 50%;
+        left: 20%;
+        transform: translate(-50%, -50%) rotate(10deg);
+      }
+      .Nelson-Mandela:hover {
+        transform: scale(1.1);
+      }
+      .Qunu {
+        top: 60%;
+        left: 80%;
+        transform: translate(-50%, -50%) rotate(-15deg);
+      }
+      .CPT {
+        position: absolute;
+        transition: transform 0.3s ease;
+      }
+      .CPT:hover {
+        transform: scale(1.5);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img
+        class="Nelson-Mandela"
+        id="nm1"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAm6UmGOj3zfTQlyOomboSYu8lEv2XPy3wJg&s.jpeg"
+        alt="Nelson Mandela Statue"
+      />
+      <img
+        class="Museum"
+        id="nm2"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqvTkVwq_KQTTVLneFRHMiLekYzzrwWaLUaQ&s.jpeg"
+        alt="Mthatha"
+      />
+      <img
+        class="Qunu"
+        id="nm3"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMFdojC9sz-eN59JJg1sWhpcdpBhSpsL4uhg&s.jpeg"
+        alt="Qunu scene"
+      />
+      <img
+        class="CPT"
+        id="nm4"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_V2ID108X1zx-v5hLiFECdZjszSsroAZT9w&s.jpeg"
+        alt="Cape Town landmark"
+      />
+    </div>
+  </body>
+</html>

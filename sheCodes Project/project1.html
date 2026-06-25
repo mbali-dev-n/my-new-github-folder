@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlantTalk Smart Pot</title>
+    <style>
+        body{
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            background: linear-gradient(#e8ffe8, #c8f7c8);
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            }
+        .container{
+            background: white;
+            max-width: 500px;
+            margin:50px auto;
+            padding: 30px;
+            border:2px solid #c8e6c9;
+            border-radius: 10%;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }    
+        h1{
+            font-size: 38px;
+            font-weight: bold;
+            color: #2e7d32;
+
+        }
+        h2{
+            font-size:28px;
+            color: #388e3c;
+        }
+        p{
+            line-height: 1.6;
+            font-size: 16px;
+
+        }
+        img{
+            width: 300px;
+            margin: 20px;
+            border-radius: 10px;
+            border:2px solid #c8e6c9;
+
+        }
+        button{
+            padding: 15px 25px;
+            margin-top: 20px;
+            font-size: 16px;
+            font-weight: bold;
+            background: linear-gradient(#4caf50, #2e7d32);
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+            transition: all 200ms ease-in-out;
+
+        }
+        button:hover{
+            background: linear-gradient(#66bb6a, #388e3c);
+            transform: scale(1.05);
+            cursor: pointer;
+
+        }
+
+        </style>
+</head>
+<body>
+    <div class = "container" >
+      <h1>  🌱PlantTalk🌱
+    </h1>
+    <hr>
+    <h2>
+        The <span>smart</span> pot that speaks for your plants
+    </h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYlY9Yf-gGIXgl_v4BYFh9snh8-Z01dlcWnA&s" alt="smart plant">
+</img>
+<p>
+    <strong>PlantTalk</strong> is an innovative smart plant that helps you take care of your plants effortlessly.
+<br><br>
+It uses sensors to detect plant needs <strong>water</strong>, <em>sunlight</em>, or attention.
+</p>
+<hr>
+<p>
+    Want to learn more about plant care?
+    <br>
+    Visit
+    <a href="https://efekto.co.za/blog/english/keeping-house-plants-happy-6-indoor-plant-care-tips/#:~:text=Keeping%20house%20plants%20happy%20involves%20a%20blend,a%20more%20humid%20microenvironment%20*%20**Control%20pests**"
+    target = "_blank" rel="noopener">Plant Care Guide</a>
+
+</p>
+
+<hr>
+<button>
+    View PlantTalk
+</button>
+
+</div>
+<script>
+function viewPlant() {
+    let name = prompt("What is your name?");
+    let plantInterest= prompt("Do you enjoy plants? (yes or no)")
+    let plantType= prompt("What type of plant are you looking for?")
+
+    if (plantInterest.toLowerCase()=== "yes") {
+        alert("Welcome "+ name + "! PlantTalk will help you understand your plants better🌱" 
+            + plantType + " will thrive with PlantTalk.");
+    } else {
+        alert("No problem " + name + "! PlantTalk can help you care for a " + plantType + " easily.");
+    }
+    
+}
+let button = document.querySelector("button");
+button.addEventListener("click", viewPlant);
+
+</script>
+</body>
+</html>

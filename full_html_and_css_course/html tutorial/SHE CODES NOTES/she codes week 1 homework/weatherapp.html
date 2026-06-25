@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      body {
+        background: linear-gradient(to bottom, #e6f0ff, #ffffff);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+      .weather-card {
+        background: white;
+        width: 400px;
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+      }
+      .weather-icon {
+        font-size: 50px;
+        margin-bottom: 10px;
+      }
+      h1 {
+        font-size: 30px;
+        color: #1a64d6;
+        margin-bottom: 10px;
+      }
+      .today-temp {
+        font-size: 25px;
+        margin-bottom: 25px;
+      }
+      .today-temp span {
+        font-weight: bold;
+      }
+      .forecast-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+        font-size: 15px;
+      }
+      .day {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        font-weight: bold;
+        color: #333;
+      }
+      .temps {
+        color: #555;
+      }
+      .description {
+        align-items: end;
+        display: flex;
+        font-weight: bold;
+      }
+      .change-btn {
+        background-color: #4dabf7;
+        color: white;
+        border: none;
+        padding: 10px 25px;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 16px;
+        margin-top: 20px;
+        transition: 0.3s ease;
+      }
+      .change-btn:hover {
+        background-color: white;
+        color: black;
+        border: 1px solid #4dabf7;
+      }
+      .footer {
+        margin-top: 20px;
+        font-size: 12px;
+        color: #999;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="weather-card">
+      <div class="weather-icon">⛅</div>
+      <h1>Currently 25° in Mthatha</h1>
+
+      <div class="today-temp">
+        15°/<span>28°</span>
+        <div class="description">Partly Cloudy</div>
+      </div>
+
+      <div class="forecast-item">
+        <div class="day">☀Tomorrow 02 March</div>
+        <div class="temps">18°/31°</div>
+        <div class="description">Sunny</div>
+      </div>
+
+      <div class="forecast-item">
+        <div class="day">🌧Tuesday 03 March</div>
+        <div class="temps">12°/18°</div>
+        <div class="description">58% Rainy</div>
+      </div>
+
+      <div class="forecast-item">
+        <div class="day">☀Wednesday 04 March</div>
+        <div class="temps">16°/37°</div>
+        <div class="description">Sunny</div>
+      </div>
+      <button class="change-btn">Change City</button>
+      <div class="footer">Coded by Mbali Ngombane</div>
+    </div>
+    <script>
+      function changeCity() {
+        let city = prompt("What city do you live in?");
+        let temps = prompt("What is the temperature?");
+        temps = Number(temps);
+        let weatherIcon = document.querySelector(".weather-icon");
+
+        if (temps < 0) {
+          weatherIcon.innerHTML = "🥶";
+        } else {
+          weatherIcon.innerHTML = "😎";
+        }
+        let h1 = document.querySelector(".weather-card h1");
+        h1.innerHTML = "Currently " + temps + "° in " + city;
+      }
+      let changeBtn = document.querySelector("button");
+      changeBtn.addEventListener("click", changeCity);
+    </script>
+  </body>
+</html>
